@@ -1,0 +1,224 @@
+
+@media(max-width: 1024px){
+    .companies_list>button>img{
+        display: block;
+        width: 100%;
+    }
+    .about_photo{
+        display: block ;
+        width: 100%;
+        position: static;
+    }
+    .about_wrapper{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .furniture_wrapper{
+        align-items: center;
+    }
+    .furniture_wrapper_list{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .furniture_wrapper_text>h2{
+        text-align: center;
+    }
+    .furniture_wrapper_text>p{
+        margin: 0 auto;
+        text-align: center;
+    }
+    .all_furnitures_bottom{
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+        
+    }
+    .photo_top_square{
+        display: none;
+    }
+    .photo_bottom_square{
+        display: none;
+    }
+    .circle{
+        display: none;
+    }
+    .customers_wrapper{
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer_content{
+        flex-direction: column;
+        align-items: center;
+        gap: 80px;
+    }
+
+}
+
+
+@media(max-width :768px){
+    .header_promo{
+        flex-direction: column;
+        align-items: center;
+    }
+    .header_photo >img{
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .header_right_content{
+        box-sizing: border-box;
+    }
+
+    .container{
+        padding: 0px 20px;
+        box-sizing: border-box;
+    }
+
+    .header_right_content>h1{
+        text-align: center;
+    }
+
+    .header_right_content>p{
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .header_right_content>button{
+        margin: 0 auto;
+    }
+
+    .header_right_content{
+     padding: 101px 18px 137px 50px;
+    }
+    .companies_list{
+        gap: 25px;
+    }
+
+    .customers_wrapper_right>img{
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+
+}
+
+@media(max-width :425px){
+    .nav_menu{
+        display: none;
+    }
+
+    .header_right_content>h1{
+        font-size: 40px;
+    }
+
+    .companies_list{
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+    .about_wrapper_right>h2{
+        text-align: center;
+    }
+    .about_wrapper_right>p{
+        text-align: center;
+    }
+    .all_furnitures_top_list{
+        box-sizing: border-box;
+        gap: 30px;
+    }
+    .all_furnitures_top_list>li>a{
+        font-size: 15px;
+        line-height: 15px;
+    }
+    .all_furnitures_img{
+        display: block;
+        width: 100%;
+    }
+    .all_furnitures_left{
+        justify-content: center;
+    }
+    .news_title{
+        font-size: 20px;
+        line-height: 30px;
+        max-width: 300px;
+    }
+    .news_text{
+        font-size: 15px;
+        line-height: 18px;
+        max-width: 350px;
+    }
+    .news_input{
+        width: 100%;
+        padding-left: 15px;
+    }
+    .input_button{
+        position: static;
+    }
+    .input_wrapper{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+    }
+    .footer_right{
+        flex-direction: column;
+        align-items: center;
+    }
+    .tour_list>ul{
+        text-align: center;
+    }
+    .company_list>ul{
+        text-align: center;
+    }
+    .subscribe_footer{
+        text-align: center;
+    }
+    .subscribe_footer>p{
+        margin: 0 auto;
+    }
+
+}
+
+@media(max-width :375px){
+    .furniture_list_text{
+        box-sizing: border-box;
+    }
+    .furniture_wrapper_list>li>img{
+        display: block;
+        width: 100%;
+    }
+    .all_furnitures_top_list{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media(max-width :320px){
+        .header_right_content{
+     padding: 80px 20px 80px 20px;
+    }
+        .header_right_content>h1{
+        font-size: 30px;
+        line-height: 120%;
+    }
+    .header_right_content>p{
+        font-size: 15px;
+    }
+    .news_title{
+        font-size: 18px;
+        line-height: 25px;
+        max-width: 200px;
+    }
+    .news_text{
+        font-size: 12px;
+        line-height: 13px;
+        max-width: 250px;
+    }
+
+}
